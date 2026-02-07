@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Medical Insurance Cost Analysis and Feature Engineering
 
 ## 🎯 Project Overview
@@ -52,3 +53,7 @@ The prepared dataset is:
 - Scaled where required  
 - Reduced to the most relevant features  
 - Ready to be used for machine learning model development
+=======
+# Insurance-EDA-Project
+Add EDA and feature engineering notebook
+>>>>>>> 671bc3b788883264eb55cf7dfa0a69d4ca3bb696
